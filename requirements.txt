@@ -1,0 +1,29 @@
+# Core dependencies for ML image classification project
+# Updated versions as of January 2026
+
+# Primary ML and data science libraries
+numpy>=1.26.0,<2.0.0  # Pin to 1.x for compatibility, update from 1.23.5
+pandas>=2.2.0,<3.0.0  # Update from 1.5.3
+scikit-learn>=1.5.0,<2.0.0  # Update from 1.2.2
+scipy>=1.13.0,<2.0.0  # Update from 1.11.4
+
+# Image processing
+Pillow>=10.0.0,<13.0.0  # CRITICAL: Update from 9.4.0 (security vulnerabilities)
+scikit-image>=0.24.0,<1.0.0  # For rgb2hsv, rgb2gray, graycomatrix, etc.
+
+# Visualization
+matplotlib>=3.8.0,<4.0.0  # Update from 3.7.1
+seaborn>=0.13.0,<1.0.0  # Update from 0.12.2
+
+# Dataset-specific library
+mlend>=1.0.0,<2.0.0
+
+# Signal processing toolkit (brings many dependencies)
+spkit>=0.0.9.6,<0.1.0
+
+# Utilities
+tqdm>=4.66.0,<5.0.0  # For progress bars
+joblib>=1.3.0,<2.0.0  # For model serialization
+
+# Note: google.colab is not included as it's Colab-specific
+# Note: librosa removed - imported but not used in code
